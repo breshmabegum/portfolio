@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reshma Begum | Data Scientist &amp; Data Analyst Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Reshma Begum — Aspiring Data Scientist and 2026 CSE graduate specializing in Python, Machine Learning, SQL, and interactive Power BI dashboards."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Reshma Begum Home">
+        <span class="brand-mark">RB</span>
+        <span class="brand-text">Reshma Begum</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#achievements">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          type="button"
+          aria-label="Toggle color theme"
+          title="Switch theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-sm btn-primary nav-cta">Hire Me</a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="availability-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Open to Data Science &amp; Analytics Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Turning raw data into <span class="gradient-text">predictive clarity</span> &amp; business impact.
+          </h1>
+
+          <p class="hero-subtitle">
+            Hi, I'm <strong>Reshma Begum</strong> — an aspiring Data Scientist and 2026 B.Tech CSE graduate from Hyderabad
+            building end-to-end Machine Learning models, production-ready SQL pipelines, and interactive Power BI dashboards.
+          </p>
+
+          <div class="role-ticker" aria-label="Core Focus Areas">
+            <span class="ticker-label">Focus:</span>
+            <span class="ticker-value" id="roleTicker">Machine Learning &amp; Predictive Modeling</span>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-secondary" id="copyEmailHero">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span>Copy Email</span>
+            </button>
+            <a
+              href="https://github.com/breshmabegum"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost"
+            >
+              <span>GitHub</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M7 17L17 7M7 7h10v10"></path>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-card">
+              <span class="metric-value">52,000+</span>
+              <span class="metric-label">Job Records Analyzed</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-value">0.91</span>
+              <span class="metric-label">Fraud Model ROC-AUC</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-value">0.82</span>
+              <span class="metric-label">Salary Model R²</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-value">8.37</span>
+              <span class="metric-label">B.Tech CSE CGPA</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-card">
+            <div class="portrait-frame">
+              <img
+                src="assets/profile.jpg"
+                alt="Portrait of Reshma Begum"
+                class="portrait-img"
+              />
+            </div>
+            <div class="portrait-badge portrait-badge-top">
+              <span class="badge-mono">Python · SQL · Power BI</span>
+            </div>
+            <div class="portrait-badge portrait-badge-bottom">
+              <div>
+                <strong>Hyderabad, India</strong>
+                <span>JNTUH CSE '26 · Grade A+ DS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Education Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title">Bridging statistical rigor with actionable business intelligence</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="glass-card about-summary reveal">
+            <h3>Professional Summary</h3>
+            <p>
+              I am an aspiring Data Scientist and 2026 Computer Science and Engineering graduate with hands-on internship
+              and project experience in Python (Pandas, NumPy, Scikit-learn), Machine Learning models (Regression,
+              Classification, Clustering), Inferential Statistics, and Production-ready SQL.
+            </p>
+            <p>
+              I enjoy taking messy, large-scale datasets from raw extraction through exploratory data analysis (EDA),
+              feature engineering, and rigorous model evaluation — and translating those predictions into intuitive
+              Power BI dashboards for decision-makers.
+            </p>
+            <div class="quick-links">
+              <a href="https://linkedin.com/in/reshma-begum-" target="_blank" rel="noopener noreferrer" class="chip-link">
+                <span>LinkedIn</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10"></path>
+                </svg>
+              </a>
+              <a href="https://github.com/breshmabegum" target="_blank" rel="noopener noreferrer" class="chip-link">
+                <span>GitHub</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10"></path>
+                </svg>
+              </a>
+              <a href="mailto:breshmabegum87@gmail.com" class="chip-link">
+                <span>breshmabegum87@gmail.com</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="glass-card education-card reveal">
+            <div class="card-badge">Education</div>
+            <h3>Bachelor of Technology in Computer Science and Engineering</h3>
+            <p class="institution">Annamacharya Institute of Technology and Science, Hyderabad (JNTUH)</p>
+            <div class="edu-meta">
+              <span class="meta-pill">2022 – 2026</span>
+              <span class="meta-pill highlight">CGPA: 8.37 / 10</span>
+            </div>
+            <div class="edu-highlights">
+              <div class="edu-highlight-item">
+                <span class="dot"></span>
+                <span>Core focus on Machine Learning, Databases, Statistics &amp; Software Engineering</span>
+              </div>
+              <div class="edu-highlight-item">
+                <span class="dot"></span>
+                <span>2nd Place Best Project Award — Team JOBLENS, Teks Academy</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Experience</span>
+          <h2 class="section-title">Industry internship &amp; real-world analytics delivery</h2>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="timeline-item glass-card">
+            <div class="timeline-header">
+              <div>
+                <span class="timeline-role-tag">Internship</span>
+                <h3>Data Analyst Intern</h3>
+                <p class="timeline-company">Infoz IT Solutions, Hyderabad</p>
+              </div>
+              <span class="timeline-date">Jan 2026 – Apr 2026</span>
+            </div>
+
+            <ul class="timeline-bullets">
+              <li>
+                Executed the <strong>JobLens</strong> market and salary analytics project using the Teks Academy dataset
+                spanning <strong>52,000+ job records</strong> across 20 months (Jan 2025 – Aug 2026).
+              </li>
+              <li>
+                Cleaned, validated, and preprocessed structured records using <strong>Python (Pandas, NumPy)</strong> and
+                <strong>SQL</strong> across 4 months, handling missing values and outliers across 8+ key attributes.
+              </li>
+              <li>
+                Built a <strong>2-page interactive Power BI dashboard</strong> and analytical summaries tracking
+                <strong>5+ hiring and salary metrics</strong> to support data-driven insights.
+              </li>
+            </ul>
+
+            <div class="tag-row">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Pandas &amp; NumPy</span>
+              <span class="tech-tag">SQL</span>
+              <span class="tech-tag">Power BI</span>
+              <span class="tech-tag">Data Cleaning</span>
+            </div>
+          </article>
+
+          <article class="timeline-item glass-card">
+            <div class="timeline-header">
+              <div>
+                <span class="timeline-role-tag">Program</span>
+                <h3>Industry Exposure Program</h3>
+                <p class="timeline-company">Infoz IT Solutions, Hyderabad</p>
+              </div>
+              <span class="timeline-date">Aug 27 – Sep 27, 2026</span>
+            </div>
+
+            <ul class="timeline-bullets">
+              <li>
+                Completed practical IT workflow and project development training focused on collaborative analytics delivery
+                and structured engineering practices.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-eyebrow">Featured Work</span>
+            <h2 class="section-title">End-to-end Data Science &amp; BI projects</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-btn" data-filter="ml" role="tab" aria-selected="false">Machine Learning</button>
+            <button type="button" class="filter-btn" data-filter="bi" role="tab" aria-selected="false">BI &amp; Analytics</button>
+            <button type="button" class="filter-btn" data-filter="sql" role="tab" aria-selected="false">SQL</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card glass-card reveal" data-categories="ml bi">
+            <div class="project-top">
+              <span class="project-category">Regression &amp; Feature Engineering</span>
+              <span class="project-stat-badge">R² 0.69 → 0.82</span>
+            </div>
+            <h3 class="project-title">JobLens Salary Prediction System</h3>
+            <p class="project-desc">
+              End-to-end Linear Regression predictive model built on 12,000+ job market records and 9 engineered features
+              to accurately estimate candidate compensation.
+            </p>
+            <div class="project-metrics-mini">
+              <div>
+                <strong>12,000+</strong>
+                <span>Records</span>
+              </div>
+              <div>
+                <strong>-18%</strong>
+                <span>Data Noise</span>
+              </div>
+              <div>
+                <strong>5-Fold</strong>
+                <span>CV Split</span>
+              </div>
+            </div>
+            <div class="tag-row">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Scikit-learn</span>
+              <span class="tech-tag">Linear Regression</span>
+              <span class="tech-tag">Pandas</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-primary open-modal-btn" data-project="joblens">
+                View Case Study
+              </button>
+              <a
+                href="https://github.com/breshmabegum"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sm btn-ghost"
+              >
+                GitHub Repo
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass-card reveal" data-categories="ml bi sql">
+            <div class="project-top">
+              <span class="project-category">Classification · Clustering · BI</span>
+              <span class="project-stat-badge">81% Accuracy</span>
+            </div>
+            <h3 class="project-title">Telecom Customer Churn Prediction &amp; Segmentation</h3>
+            <p class="project-desc">
+              Combined supervised classification (Logistic Regression, Decision Tree) with K-Means clustering and Power BI
+              cohort views across 7,000+ customer records.
+            </p>
+            <div class="project-metrics-mini">
+              <div>
+                <strong>7,000+</strong>
+                <span>Customers</span>
+              </div>
+              <div>
+                <strong>4 Tiers</strong>
+                <span>K-Means</span>
+              </div>
+              <div>
+                <strong>26%</strong>
+                <span>Risk Churn</span>
+              </div>
+            </div>
+            <div class="tag-row">
+              <span class="tech-tag">Scikit-learn</span>
+              <span class="tech-tag">K-Means</span>
+              <span class="tech-tag">SQL</span>
+              <span class="tech-tag">Power BI</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-primary open-modal-btn" data-project="churn">
+                View Case Study
+              </button>
+              <a
+                href="https://github.com/breshmabegum"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sm btn-ghost"
+              >
+                GitHub Repo
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card glass-card reveal" data-categories="ml">
+            <div class="project-top">
+              <span class="project-category">Anomaly &amp; Risk Detection</span>
+              <span class="project-stat-badge">0.91 ROC-AUC</span>
+            </div>
+            <h3 class="project-title">Credit Card Fraud &amp; Transaction Risk Detection</h3>
+            <p class="project-desc">
+              Binary classification system over 50,000+ financial transactions and 14 features, tackling severe class
+              imbalance via stratified sampling and threshold tuning.
+            </p>
+            <div class="project-metrics-mini">
+              <div>
+                <strong>50,000+</strong>
+                <span>Transactions</span>
+              </div>
+              <div>
+                <strong>84%</strong>
+                <span>Recall</span>
+              </div>
+              <div>
+                <strong>0.81</strong>
+                <span>F1-Score</span>
+              </div>
+            </div>
+            <div class="tag-row">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Scikit-learn</span>
+              <span class="tech-tag">Classification</span>
+              <span class="tech-tag">Pandas</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-sm btn-primary open-modal-btn" data-project="fraud">
+                View Case Study
+              </button>
+              <a
+                href="https://github.com/breshmabegum"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sm btn-ghost"
+              >
+                GitHub Repo
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Technical Toolkit</span>
+          <h2 class="section-title">Skills across the full data lifecycle</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card glass-card reveal">
+            <div class="skill-icon">01</div>
+            <h3>Programming &amp; Libraries</h3>
+            <div class="tag-row">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Pandas</span>
+              <span class="tech-tag">NumPy</span>
+              <span class="tech-tag">Matplotlib</span>
+              <span class="tech-tag">Seaborn</span>
+              <span class="tech-tag">Scikit-learn</span>
+              <span class="tech-tag">Streamlit</span>
+              <span class="tech-tag">OpenCV</span>
+              <span class="tech-tag">InsightFace</span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal">
+            <div class="skill-icon">02</div>
+            <h3>Machine Learning Models</h3>
+            <div class="tag-row">
+              <span class="tech-tag">Regression</span>
+              <span class="tech-tag">Classification</span>
+              <span class="tech-tag">Clustering</span>
+              <span class="tech-tag">Supervised Learning</span>
+              <span class="tech-tag">Unsupervised Learning</span>
+              <span class="tech-tag">Feature Engineering</span>
+              <span class="tech-tag">Model Evaluation</span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal">
+            <div class="skill-icon">03</div>
+            <h3>Statistics &amp; Analysis</h3>
+            <div class="tag-row">
+              <span class="tech-tag">Inferential Statistics</span>
+              <span class="tech-tag">Hypothesis Testing</span>
+              <span class="tech-tag">Exploratory Data Analysis (EDA)</span>
+              <span class="tech-tag">Data Cleaning</span>
+              <span class="tech-tag">Data Preprocessing</span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal">
+            <div class="skill-icon">04</div>
+            <h3>Databases &amp; SQL</h3>
+            <div class="tag-row">
+              <span class="tech-tag">Production-ready SQL</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">Multi-table Joins</span>
+              <span class="tech-tag">Subqueries</span>
+              <span class="tech-tag">Window Functions</span>
+              <span class="tech-tag">CTEs</span>
+              <span class="tech-tag">Aggregations</span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal">
+            <div class="skill-icon">05</div>
+            <h3>BI &amp; Spreadsheets</h3>
+            <div class="tag-row">
+              <span class="tech-tag">Power BI (DAX)</span>
+              <span class="tech-tag">Power Query</span>
+              <span class="tech-tag">Star Schema Modeling</span>
+              <span class="tech-tag">Tableau</span>
+              <span class="tech-tag">Advanced Excel</span>
+              <span class="tech-tag">Pivot Tables</span>
+              <span class="tech-tag">VLOOKUP / XLOOKUP</span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal">
+            <div class="skill-icon">06</div>
+            <h3>Developer Tools</h3>
+            <div class="tag-row">
+              <span class="tech-tag">VS Code</span>
+              <span class="tech-tag">Jupyter Notebook</span>
+              <span class="tech-tag">Google Colab</span>
+              <span class="tech-tag">Git</span>
+              <span class="tech-tag">GitHub</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Certifications -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Recognition &amp; Credentials</span>
+          <h2 class="section-title">Achievements &amp; Certifications</h2>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card glass-card reveal">
+            <span class="cert-badge award">2nd Place Award</span>
+            <h3>Best Project — Team JOBLENS</h3>
+            <p>
+              Awarded 2nd Place at the Data Analytics Project Presentation at Teks Academy, Dilsukhnagar for end-to-end
+              salary analytics and modeling.
+            </p>
+          </article>
+
+          <article class="cert-card glass-card reveal">
+            <span class="cert-badge grade">Grade: A+</span>
+            <h3>Real-Time Training in Data Science</h3>
+            <p>
+              Completed comprehensive Data Science training at Teks Academy (May 2026 – Nov 2026).
+            </p>
+            <span class="cert-id">Credential ID: TAD1105262488</span>
+          </article>
+
+          <article class="cert-card glass-card reveal">
+            <span class="cert-badge">Training</span>
+            <h3>Industry Exposure Program</h3>
+            <p>
+              Completed practical IT workflow and project development training at Infoz IT Solutions (Aug 27 – Sep 27, 2026).
+            </p>
+          </article>
+
+          <article class="cert-card glass-card reveal">
+            <span class="cert-badge">Certifications</span>
+            <h3>Specialized Micro-Credentials</h3>
+            <ul class="cert-list">
+              <li>30 Days Power BI Micro Course (ISO 9001:2015)</li>
+              <li>Certified Python using AI</li>
+              <li>ICAT National Aptitude Test</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-wrapper glass-card reveal">
+          <div class="contact-info">
+            <span class="section-eyebrow">Get In Touch</span>
+            <h2 class="section-title">Let's build data-driven solutions together</h2>
+            <p class="contact-lead">
+              Looking for a motivated Data Analyst or Junior Data Scientist? I'm based in Hyderabad, India and open to
+              full-time roles, internships, and analytics collaborations.
+            </p>
+
+            <div class="contact-items">
+              <div class="contact-item">
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:breshmabegum87@gmail.com" class="contact-value">breshmabegum87@gmail.com</a>
+                </div>
+                <button type="button" class="copy-mini-btn" data-copy="breshmabegum87@gmail.com">Copy</button>
+              </div>
+
+              <div class="contact-item">
+                <div>
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+919014891732" class="contact-value">+91 9014891732</a>
+                </div>
+                <button type="button" class="copy-mini-btn" data-copy="+91 9014891732">Copy</button>
+              </div>
+
+              <div class="contact-item">
+                <div>
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Hyderabad, Telangana, India</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a
+                href="https://linkedin.com/in/reshma-begum-"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-sm"
+              >
+                LinkedIn Profile
+              </a>
+              <a
+                href="https://github.com/breshmabegum"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-sm"
+              >
+                GitHub Profile
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <h3>Send a Quick Message</h3>
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" placeholder="e.g. Priya Sharma" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail">Your Email</label>
+              <input type="email" id="senderEmail" name="email" placeholder="you@company.com" required />
+            </div>
+            <div class="form-group">
+              <label for="senderMessage">Message</label>
+              <textarea
+                id="senderMessage"
+                name="message"
+                rows="4"
+                placeholder="Tell me about the role or project..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Compose Email to Reshma
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="yearNow">2026</span> Reshma Begum. Crafted with precision.</p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog glass-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <span class="section-eyebrow" id="modalCategory"></span>
+      <h3 class="modal-title" id="modalTitle"></h3>
+      <p class="modal-summary" id="modalSummary"></p>
+
+      <div class="modal-metrics" id="modalMetrics"></div>
+
+      <div class="modal-section">
+        <h4>Methodology &amp; Key Highlights</h4>
+        <ul id="modalBullets"></ul>
+      </div>
+
+      <div class="modal-section">
+        <h4>Tech Stack</h4>
+        <div class="tag-row" id="modalTags"></div>
+      </div>
+
+      <div class="modal-footer">
+        <a
+          href="https://github.com/breshmabegum"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-sm"
+        >
+          View on GitHub
+        </a>
+        <button type="button" class="btn btn-ghost btn-sm" id="modalDoneBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
