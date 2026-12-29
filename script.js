@@ -124,7 +124,8 @@ document.addEventListener("DOMContentLoaded", () => {
         "Evaluated with R², MAE, and RMSE, and deployed a live interactive Streamlit web app."
       ],
       tags: ["Python", "Scikit-learn", "Linear Regression", "Gradient Boosting", "Streamlit"],
-      repoUrl: "https://github.com/breshmabegum/JobLens-Salary-Prediction"
+      repoUrl: "https://github.com/breshmabegum/JobLens-Salary-Prediction",
+      liveUrl: "https://breshmabegum-joblens-salary-prediction-streamlit-app-wv78or.streamlit.app/"
     },
     churn: {
       category: "Classification · Clustering",
@@ -142,7 +143,8 @@ document.addEventListener("DOMContentLoaded", () => {
         "Identified highest-risk segment (11,942 customers) with a 55.23% churn rate vs. 49.56% overall churn rate and deployed a live Streamlit app."
       ],
       tags: ["Python", "Scikit-learn", "K-Means", "Classification", "Streamlit"],
-      repoUrl: "https://github.com/breshmabegum/telecom-customer-churn"
+      repoUrl: "https://github.com/breshmabegum/telecom-customer-churn",
+      liveUrl: "https://breshmabegum-telecom-customer-churn-app-j8cqx6.streamlit.app/"
     }
   };
 
