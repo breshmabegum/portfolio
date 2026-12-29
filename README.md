@@ -14,8 +14,8 @@ Personal portfolio website showcasing Data Science, Machine Learning, GenAI/RAG,
 
 ## Featured Projects
 - **[DocuMind - GenAI / RAG Chat Assistant](https://github.com/breshmabegum/documind-rag-assistant)** ([Live App](https://hnbtsqcnranucmvtvmv7rg.streamlit.app)) — End-to-end RAG web app (PDF, TXT, MD) with TF-IDF cosine similarity, page-level inline citations, and optional Gemini API synthesis (`11 chunks/page`, sub-second retrieval).
-- **[JobLens Salary Prediction System](https://github.com/breshmabegum/JobLens-Salary-Prediction)** — Linear Regression and HistGradientBoosting models on 50,000 job records and 9 features (`0.98 R²`, `$4,369 MAE`), deployed as a live Streamlit app.
-- **[Telecom Customer Churn Prediction & Segmentation](https://github.com/breshmabegum/telecom-customer-churn)** — Classification models (`62.62%` test accuracy, `0.679` ROC-AUC) + 4-segment K-Means clustering on 50,000 customer records (`55.23%` high-risk segment churn rate), deployed on Streamlit.
+- **[JobLens Salary Prediction System](https://github.com/breshmabegum/JobLens-Salary-Prediction)** ([Live App](https://breshmabegum-joblens-salary-prediction-streamlit-app-wv78or.streamlit.app/)) — Linear Regression and HistGradientBoosting models on 50,000 job records and 9 features (`0.98 R²`, `$4,369 MAE`), deployed as a live Streamlit app.
+- **[Telecom Customer Churn Prediction & Segmentation](https://github.com/breshmabegum/telecom-customer-churn)** ([Live App](https://breshmabegum-telecom-customer-churn-app-j8cqx6.streamlit.app/)) — Classification models (`62.62%` test accuracy, `0.679` ROC-AUC) + 4-segment K-Means clustering on 50,000 customer records (`55.23%` high-risk segment churn rate), deployed on Streamlit.
 
 ## Certifications & Achievements
 - **2nd Place Award — Best Project, Team JOBLENS** (Teks Academy)
