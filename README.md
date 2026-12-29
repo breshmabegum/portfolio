@@ -1,13 +1,26 @@
-# Reshma Begum — Data Science & Analytics Portfolio
+# Reshma Begum — Data Science, Analytics & AI/ML Portfolio
 
-Personal portfolio website showcasing Data Science, Machine Learning, SQL, and Power BI projects.
+Personal portfolio website showcasing Data Science, Machine Learning, GenAI/RAG, SQL, and Power BI projects.
 
 - **Live Portfolio:** https://breshmabegum.github.io/portfolio/
 - **LinkedIn:** https://linkedin.com/in/reshma-begum-
 - **GitHub:** https://github.com/breshmabegum
 - **Email:** breshmabegum87@gmail.com
 
+## Experience
+- **Data Science Intern — Arrowstack Technologies** (30-Day Internship): Data analysis, machine learning basics, and practical problem solving.
+- **Project Extern — Zetheta Algorithms Pvt. Ltd.**: MatRisk AI (Python/ML risk analysis) and Autonomous Financial Research Agent (Agentic AI).
+- **Data Analyst Intern — Infoz IT Solutions, Hyderabad** (`Jan 2026 – Apr 2026`): Analyzed 52,000+ job market records using Python (Pandas, NumPy) and SQL, cleaned 8+ columns, and built a 2-page interactive Power BI dashboard.
+
 ## Featured Projects
-- **JobLens Salary Prediction System** — Linear Regression model across 12,000+ job records (`R²: 0.69 → 0.82`)
-- **Telecom Customer Churn Prediction & Segmentation** — Classification (`81%` accuracy) + K-Means clustering + Power BI
-- **Credit Card Fraud & Transaction Risk Detection** — Binary classification on 50,000+ transactions (`0.91` ROC-AUC)
+- **[DocuMind - GenAI / RAG Chat Assistant](https://github.com/breshmabegum/documind-rag-assistant)** ([Live App](https://hnbtsqcnranucmvtvmv7rg.streamlit.app)) — End-to-end RAG web app (PDF, TXT, MD) with TF-IDF cosine similarity, page-level inline citations, and optional Gemini API synthesis (`11 chunks/page`, sub-second retrieval).
+- **[JobLens Salary Prediction System](https://github.com/breshmabegum/JobLens-Salary-Prediction)** — Linear Regression and HistGradientBoosting models on 50,000 job records and 9 features (`0.98 R²`, `$4,369 MAE`), deployed as a live Streamlit app.
+- **[Telecom Customer Churn Prediction & Segmentation](https://github.com/breshmabegum/telecom-customer-churn)** — Classification models (`62.62%` test accuracy, `0.679` ROC-AUC) + 4-segment K-Means clustering on 50,000 customer records (`55.23%` high-risk segment churn rate), deployed on Streamlit.
+
+## Certifications & Achievements
+- **2nd Place Award — Best Project, Team JOBLENS** (Teks Academy)
+- **Microsoft Azure AI Essentials Professional Certificate** (Microsoft & LinkedIn)
+- **Honeywell Future Skills Edge Program on AI - 80 Hours** (Honeywell & BharatCares)
+- **Real-Time Training in Data Science (Grade: A+)** — Teks Academy
+- **Industry Exposure Program** — Infoz IT Solutions
+- **30 Days Power BI Micro Course** & **Certified Python using AI**
