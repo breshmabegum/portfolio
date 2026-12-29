@@ -41,8 +41,9 @@ document.addEventListener("DOMContentLoaded", () => {
      ----------------------------------------- */
   const roleTicker = document.getElementById("roleTicker");
   const focusAreas = [
+    "GenAI / RAG Applications & Document Q&A",
     "Machine Learning & Predictive Modeling",
-    "Python (Pandas, NumPy, Scikit-learn)",
+    "Python (Pandas, NumPy, Scikit-learn, Streamlit)",
     "Production-Ready SQL & Window Functions",
     "Power BI Dashboards & Star Schema Modeling",
     "Exploratory Data Analysis & Statistics"
@@ -88,56 +89,60 @@ document.addEventListener("DOMContentLoaded", () => {
      5. Project Case Study Modal
      ----------------------------------------- */
   const projectData = {
+    documind: {
+      category: "GenAI / RAG · Document Q&A",
+      title: "DocuMind - GenAI / RAG Chat Assistant",
+      summary:
+        "Built an end-to-end RAG web app supporting 3 formats (PDF, TXT, MD) for document Q&A with page-level inline citations, relevance scores, and optional Gemini API synthesis with zero-cost extractive fallback.",
+      metrics: [
+        { value: "3 Formats", label: "PDF, TXT, MD" },
+        { value: "2–8 Top-K", label: "TF-IDF Cosine" },
+        { value: "11 / Page", label: "Sub-sec Retrieval" }
+      ],
+      bullets: [
+        "Built an end-to-end RAG web app supporting 3 formats (PDF, TXT, MD) for document Q&A with page-level inline citations and relevance scores.",
+        "Implemented tunable chunking (300–1,200 chars, 50–300 overlap), Top-K retrieval (2–8 passages) via TF-IDF cosine similarity, and optional Gemini API synthesis with zero-cost extractive fallback.",
+        "Tested on multi-section resumes (11 chunks indexed per page, sub-second retrieval) and deployed as a live Streamlit web app."
+      ],
+      tags: ["Python", "Scikit-learn", "Gemini API", "pypdf", "TF-IDF", "Streamlit"],
+      repoUrl: "https://github.com/breshmabegum/documind-rag-assistant",
+      liveUrl: "https://hnbtsqcnranucmvtvmv7rg.streamlit.app"
+    },
     joblens: {
       category: "Regression & Feature Engineering",
       title: "JobLens Salary Prediction System",
       summary:
-        "Built an end-to-end Linear Regression predictive model across 12,000+ job market records and 9 engineered features to estimate candidate compensation with reproducible training pipelines.",
+        "Built Linear Regression and HistGradientBoosting models on 50,000 job records and 9 features using One-Hot Encoding and an 80:20 train-test split to predict salaries ($38,779 to $325,052; mean $145,735) with a live Streamlit web app.",
       metrics: [
-        { value: "0.69 → 0.82", label: "Model R² Fit" },
-        { value: "-18%", label: "Noise Reduction" },
-        { value: "5-Fold", label: "Cross-Validation" }
+        { value: "0.98", label: "Model R² Fit" },
+        { value: "$4,369", label: "Model MAE" },
+        { value: "50,000", label: "Job Records" }
       ],
       bullets: [
-        "Engineered 9 domain-relevant features across 12,000+ structured job market records.",
-        "Performed feature scaling, categorical encoding, and outlier handling in Python (Pandas, NumPy), reducing data noise by 18% and improving model fit (R²) from 0.69 to 0.82.",
-        "Evaluated prediction accuracy using MAE and RMSE across a 5-fold validation split and published the reproducible training pipeline on GitHub."
+        "Built Linear Regression and HistGradientBoosting models on 50,000 job records and 9 features (role, experience, skills, education, industry, size, location, remote, certs).",
+        "Used One-Hot Encoding and 80:20 train-test split to predict salaries ($38,779 to $325,052; mean $145,735), achieving 0.98 R² and $4,369 MAE.",
+        "Evaluated with R², MAE, and RMSE, and deployed a live interactive Streamlit web app."
       ],
-      tags: ["Python", "Scikit-learn", "Linear Regression", "Feature Engineering", "Pandas", "NumPy"]
+      tags: ["Python", "Scikit-learn", "Linear Regression", "Gradient Boosting", "Streamlit"],
+      repoUrl: "https://github.com/breshmabegum/JobLens-Salary-Prediction"
     },
     churn: {
-      category: "Classification · Clustering · BI",
+      category: "Classification · Clustering",
       title: "Telecom Customer Churn Prediction & Segmentation",
       summary:
-        "Combined supervised churn prediction with unsupervised K-Means segmentation and SQL-backed Power BI reporting to pinpoint high-risk customer cohorts.",
+        "Built Logistic Regression, Decision Tree, Random Forest, and HistGradientBoosting models on 50,000 real customer records across 15 business features plus K-Means clustering into 4 behavioral segments, deployed as a live Streamlit app.",
       metrics: [
-        { value: "81%", label: "Test Accuracy" },
-        { value: "4 Tiers", label: "K-Means Segments" },
-        { value: "26%", label: "High-Risk Churn" }
+        { value: "0.679", label: "ROC-AUC Score" },
+        { value: "62.62%", label: "Test Accuracy" },
+        { value: "55.23%", label: "High-Risk Churn" }
       ],
       bullets: [
-        "Built a supervised classification pipeline (Logistic Regression, Decision Tree) on 7,000+ customer records with an 80:20 train-test split, achieving 81% test accuracy.",
-        "Applied K-Means clustering across 5 behavioral features (validated via Elbow method) to segment customers into 4 tiers across tenure, billing, and usage.",
-        "Extracted cohort metrics with SQL queries and designed a Power BI summary view highlighting high-risk segments driving a 26% churn rate across 3 plans."
+        "Built Logistic Regression, Decision Tree, Random Forest, and HistGradientBoosting models on 50,000 real customer records across 15 key business features (80:20 stratified split; tenure: 6–61 months), achieving 62.62% test accuracy and 0.679 ROC-AUC.",
+        "Grouped customers into 4 behavioral segments using K-Means clustering across 5 core features (revenue, minutes, monthly charge, tenure, equipment days).",
+        "Identified highest-risk segment (11,942 customers) with a 55.23% churn rate vs. 49.56% overall churn rate and deployed a live Streamlit app."
       ],
-      tags: ["Python", "Scikit-learn", "Logistic Regression", "Decision Tree", "K-Means", "SQL", "Power BI"]
-    },
-    fraud: {
-      category: "Anomaly & Risk Detection",
-      title: "Credit Card Fraud & Transaction Risk Detection",
-      summary:
-        "Developed a high-recall binary classification pipeline across 50,000+ financial transaction records and 14 features to detect anomalous and fraudulent activity under severe class imbalance.",
-      metrics: [
-        { value: "0.91", label: "ROC-AUC Score" },
-        { value: "84% / 79%", label: "Recall / Precision" },
-        { value: "0.81", label: "F1-Score" }
-      ],
-      bullets: [
-        "Developed a binary classification model across 50,000+ financial transaction records and 14 features to detect fraudulent activities and anomalies.",
-        "Addressed severe class imbalance using stratified sampling and threshold tuning, achieving 0.91 ROC-AUC, 84% Recall, 79% Precision, and 0.81 F1-score.",
-        "Analyzed false positives and false negatives across 3 probability thresholds via Confusion Matrix and Precision-Recall curves to optimize alert volume."
-      ],
-      tags: ["Python", "Scikit-learn", "Classification", "Model Evaluation", "Pandas", "Stratified Sampling"]
+      tags: ["Python", "Scikit-learn", "K-Means", "Classification", "Streamlit"],
+      repoUrl: "https://github.com/breshmabegum/telecom-customer-churn"
     }
   };
 
@@ -150,6 +155,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const modalMetrics = document.getElementById("modalMetrics");
   const modalBullets = document.getElementById("modalBullets");
   const modalTags = document.getElementById("modalTags");
+  const modalRepoLink = document.getElementById("modalRepoLink");
+  const modalLiveLink = document.getElementById("modalLiveLink");
 
   function openModal(projectKey) {
     const data = projectData[projectKey];
@@ -171,6 +178,18 @@ document.addEventListener("DOMContentLoaded", () => {
 
     modalBullets.innerHTML = data.bullets.map((b) => `<li>${b}</li>`).join("");
     modalTags.innerHTML = data.tags.map((t) => `<span class="tech-tag">${t}</span>`).join("");
+
+    if (modalRepoLink) {
+      modalRepoLink.href = data.repoUrl || "https://github.com/breshmabegum";
+    }
+    if (modalLiveLink) {
+      if (data.liveUrl) {
+        modalLiveLink.href = data.liveUrl;
+        modalLiveLink.hidden = false;
+      } else {
+        modalLiveLink.hidden = true;
+      }
+    }
 
     modal.hidden = false;
     document.body.style.overflow = "hidden";
