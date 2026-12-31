@@ -41,6 +41,7 @@ document.addEventListener("DOMContentLoaded", () => {
      ----------------------------------------- */
   const roleTicker = document.getElementById("roleTicker");
   const focusAreas = [
+    "Hugging Face, Two-Stage RAG & GenAI",
     "GenAI / RAG Applications & Document Q&A",
     "Machine Learning & Predictive Modeling",
     "Python (Pandas, NumPy, Scikit-learn, Streamlit)",
@@ -90,23 +91,23 @@ document.addEventListener("DOMContentLoaded", () => {
      ----------------------------------------- */
   const projectData = {
     documind: {
-      category: "GenAI / RAG · Document Q&A",
-      title: "DocuMind - GenAI / RAG Chat Assistant",
+      category: "GenAI · Two-Stage RAG (Hugging Face)",
+      title: "DocuMind v2 — Semantic RAG Assistant",
       summary:
-        "Built an end-to-end RAG web app supporting 3 formats (PDF, TXT, MD) for document Q&A with page-level inline citations, relevance scores, and optional Gemini API synthesis with zero-cost extractive fallback.",
+        "Document Q&A assistant upgraded from keyword TF-IDF to a Two-Stage Retrieval pipeline combining Hugging Face Bi-Encoder dense embeddings, Hybrid Search, and Cross-Encoder reranking — deployed live for free on Hugging Face Spaces using Transformers.js.",
       metrics: [
-        { value: "3 Formats", label: "PDF, TXT, MD" },
-        { value: "2–8 Top-K", label: "TF-IDF Cosine" },
-        { value: "11 / Page", label: "Sub-sec Retrieval" }
+        { value: "0.000 → 0.447", label: "Synonym Recall" },
+        { value: "+6.13 vs -11.13", label: "Reranker Logit Gap" },
+        { value: "384-dim", label: "MiniLM Embeddings" }
       ],
       bullets: [
-        "Built an end-to-end RAG web app supporting 3 formats (PDF, TXT, MD) for document Q&A with page-level inline citations and relevance scores.",
-        "Implemented tunable chunking (300–1,200 chars, 50–300 overlap), Top-K retrieval (2–8 passages) via TF-IDF cosine similarity, and optional Gemini API synthesis with zero-cost extractive fallback.",
-        "Tested on multi-section resumes (11 chunks indexed per page, sub-second retrieval) and deployed as a live Streamlit web app."
+        "Stage 1 (Hybrid Recall): Blends TF-IDF keyword matching with Hugging Face all-MiniLM-L6-v2 384-dim dense embeddings using a tunable semantic weight (α = 0.7).",
+        "Stage 2 (Cross-Encoder Precision): Re-scores candidate pairs with cross-encoder/ms-marco-MiniLM-L-6-v2 to push true answers (+6.13 logit) far above keyword distractors (-11.13 logit).",
+        "Deployed as a free client-side Hugging Face Static Space (Transformers.js) at huggingface.co/spaces/reshmabegum/documind-rag-assistant, plus Python Streamlit and Gradio UIs on GitHub."
       ],
-      tags: ["Python", "Scikit-learn", "Gemini API", "pypdf", "TF-IDF", "Streamlit"],
+      tags: ["Python", "Hugging Face", "Sentence-Transformers", "Cross-Encoder", "Transformers.js", "Gradio", "Streamlit"],
       repoUrl: "https://github.com/breshmabegum/documind-rag-assistant",
-      liveUrl: "https://hnbtsqcnranucmvtvmv7rg.streamlit.app"
+      liveUrl: "https://huggingface.co/spaces/reshmabegum/documind-rag-assistant"
     },
     joblens: {
       category: "Regression & Feature Engineering",

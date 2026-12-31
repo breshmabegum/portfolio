@@ -122,6 +122,17 @@
                 <path d="M7 17L17 7M7 7h10v10"></path>
               </svg>
             </a>
+            <a
+              href="https://huggingface.co/reshmabegum"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost"
+            >
+              <span>Hugging Face</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M7 17L17 7M7 7h10v10"></path>
+              </svg>
+            </a>
           </div>
 
           <div class="hero-metrics">
@@ -196,6 +207,12 @@
               </a>
               <a href="https://github.com/breshmabegum" target="_blank" rel="noopener noreferrer" class="chip-link">
                 <span>GitHub</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10"></path>
+                </svg>
+              </a>
+              <a href="https://huggingface.co/reshmabegum" target="_blank" rel="noopener noreferrer" class="chip-link">
+                <span>Hugging Face</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                   <path d="M7 17L17 7M7 7h10v10"></path>
                 </svg>
@@ -346,36 +363,38 @@
         </div>
 
         <div class="projects-grid">
-          <!-- Project 1: DocuMind -->
+          <!-- Project 1: DocuMind v2 -->
           <article class="project-card glass-card reveal" data-categories="genai ml">
             <div class="project-top">
-              <span class="project-category">GenAI / RAG · Document Q&amp;A</span>
-              <span class="project-stat-badge">TF-IDF + Gemini</span>
+              <span class="project-category">GenAI · Two-Stage RAG</span>
+              <span class="project-stat-badge">Live on HF Spaces</span>
             </div>
-            <h3 class="project-title">DocuMind - GenAI / RAG Chat Assistant</h3>
+            <h3 class="project-title">DocuMind v2 — Semantic RAG Assistant</h3>
             <p class="project-desc">
-              Built an end-to-end RAG web app supporting 3 formats (PDF, TXT, MD) for document Q&amp;A with page-level
-              inline citations, relevance scores, and optional Gemini API synthesis with zero-cost extractive fallback.
+              Upgraded keyword RAG to Two-Stage Retrieval: Stage 1 Hybrid (TF-IDF + Hugging Face
+              <code>all-MiniLM-L6-v2</code> Bi-Encoder, &alpha;=0.7) and Stage 2 Cross-Encoder reranking
+              (<code>ms-marco-MiniLM-L-6-v2</code>), deployed free on Hugging Face Spaces with Transformers.js.
             </p>
             <div class="project-metrics-mini">
               <div>
-                <strong>3 Formats</strong>
-                <span>PDF, TXT, MD</span>
+                <strong>0.447</strong>
+                <span>vs 0.000 TF-IDF</span>
               </div>
               <div>
-                <strong>2–8 Top-K</strong>
-                <span>TF-IDF Cosine</span>
+                <strong>+6.13</strong>
+                <span>vs -11.13 Logit</span>
               </div>
               <div>
-                <strong>11 / Page</strong>
-                <span>Sub-sec RAG</span>
+                <strong>384-dim</strong>
+                <span>Dense Vectors</span>
               </div>
             </div>
             <div class="tag-row">
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">Scikit-learn</span>
-              <span class="tech-tag">Gemini API</span>
-              <span class="tech-tag">pypdf</span>
+              <span class="tech-tag">Hugging Face</span>
+              <span class="tech-tag">Sentence-Transformers</span>
+              <span class="tech-tag">Cross-Encoder</span>
+              <span class="tech-tag">Transformers.js</span>
+              <span class="tech-tag">Gradio</span>
               <span class="tech-tag">Streamlit</span>
             </div>
             <div class="project-actions">
@@ -383,12 +402,12 @@
                 View Case Study
               </button>
               <a
-                href="https://hnbtsqcnranucmvtvmv7rg.streamlit.app"
+                href="https://huggingface.co/spaces/reshmabegum/documind-rag-assistant"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn btn-sm btn-secondary"
               >
-                Live App
+                Live HF Space
               </a>
               <a
                 href="https://github.com/breshmabegum/documind-rag-assistant"
@@ -534,6 +553,7 @@
               <span class="tech-tag">Seaborn</span>
               <span class="tech-tag">Scikit-learn</span>
               <span class="tech-tag">Streamlit</span>
+              <span class="tech-tag">Gradio</span>
             </div>
           </article>
 
@@ -546,9 +566,12 @@
               <span class="tech-tag">Clustering</span>
               <span class="tech-tag">Feature Engineering</span>
               <span class="tech-tag">Model Evaluation</span>
-              <span class="tech-tag">GenAI / RAG</span>
+              <span class="tech-tag">Hugging Face</span>
+              <span class="tech-tag">Sentence-Transformers</span>
+              <span class="tech-tag">Cross-Encoder Reranking</span>
+              <span class="tech-tag">Transformers.js</span>
+              <span class="tech-tag">Two-Stage RAG</span>
               <span class="tech-tag">TF-IDF</span>
-              <span class="tech-tag">Cosine Similarity</span>
               <span class="tech-tag">Gemini API</span>
             </div>
           </article>
@@ -721,6 +744,14 @@
                 class="btn btn-secondary btn-sm"
               >
                 GitHub Profile
+              </a>
+              <a
+                href="https://huggingface.co/reshmabegum"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-sm"
+              >
+                Hugging Face Profile
               </a>
             </div>
           </div>
