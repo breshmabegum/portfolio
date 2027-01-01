@@ -110,21 +110,21 @@ document.addEventListener("DOMContentLoaded", () => {
       liveUrl: "https://huggingface.co/spaces/reshmabegum/documind-rag-assistant"
     },
     joblens: {
-      category: "Regression & Feature Engineering",
-      title: "JobLens Salary Prediction System",
+      category: "Live ETL · Resume Matcher · Explainable ML",
+      title: "JobLens Live — Job Market, Resume Matcher & Salary App",
       summary:
-        "Built Linear Regression and HistGradientBoosting models on 50,000 job records and 9 features using One-Hot Encoding and an 80:20 train-test split to predict salaries ($38,779 to $325,052; mean $145,735) with a live Streamlit web app.",
+        "Real-time job market & salary prediction web app trained on 250,000 job records (9 features), connected to live public job APIs, daily GitHub Actions auto-updates, in-memory PDF/DOCX/TXT resume matching, and Hyderabad/India direct Apply links.",
       metrics: [
-        { value: "0.98", label: "Model R² Fit" },
-        { value: "$4,369", label: "Model MAE" },
-        { value: "50,000", label: "Job Records" }
+        { value: "0.9805", label: "Model R² Fit" },
+        { value: "$4,155", label: "Model MAE" },
+        { value: "250,000", label: "Job Records" }
       ],
       bullets: [
-        "Built Linear Regression and HistGradientBoosting models on 50,000 job records and 9 features (role, experience, skills, education, industry, size, location, remote, certs).",
-        "Used One-Hot Encoding and 80:20 train-test split to predict salaries ($38,779 to $325,052; mean $145,735), achieving 0.98 R² and $4,369 MAE.",
-        "Evaluated with R², MAE, and RMSE, and deployed a live interactive Streamlit web app."
+        "Built a live salary predictor on 250,000 job records (9 features), achieving 0.9805 R², $4,155 average error, and 3.06% MAPE with clear Waterfall charts explaining what drives salary.",
+        "Connected free live job APIs (Remotive, Jobicy, Arbeitnow, Open ER-API FX) with daily GitHub Actions auto-updates so job listings and USD/INR rates stay fresh automatically.",
+        "Added in-memory resume upload (PDF/DOCX/TXT) to match skills against live jobs, highlight missing skills, and give direct Apply links for Hyderabad/India on LinkedIn, Naukri, Indeed, Foundit, and Internshala."
       ],
-      tags: ["Python", "Scikit-learn", "Linear Regression", "Gradient Boosting", "Streamlit"],
+      tags: ["Python", "Scikit-learn", "Streamlit", "Plotly", "GitHub Actions"],
       repoUrl: "https://github.com/breshmabegum/JobLens-Salary-Prediction",
       liveUrl: "https://breshmabegum-joblens-salary-prediction-streamlit-app-wv78or.streamlit.app/"
     },
